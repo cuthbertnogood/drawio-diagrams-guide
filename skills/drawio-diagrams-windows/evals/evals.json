@@ -1,0 +1,20 @@
+{
+  "skill": "drawio-diagrams-windows",
+  "test_cases": [
+    {
+      "name": "generate_clean_diagram",
+      "input": "Create a readable architecture diagram with orthogonal lines and text that does not overflow",
+      "assertions": ["Uses orthogonalEdgeStyle", "Requires whiteSpace=wrap", "Mentions spacing and font size"]
+    },
+    {
+      "name": "fix_text_overflow",
+      "input": "Text in my draw.io shapes is going outside the boxes, how should AI generate them correctly",
+      "assertions": ["Recommends whiteSpace=wrap and sufficient size", "Suggests autosize or wider shapes"]
+    },
+    {
+      "name": "routing_rules",
+      "input": "How to make sure connectors route around shapes in draw.io",
+      "assertions": ["Specifies orthogonalEdgeStyle and auto-route", "Avoids crossings"]
+    }
+  ]
+}

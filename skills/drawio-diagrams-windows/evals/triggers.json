@@ -1,0 +1,25 @@
+{
+  "skill": "drawio-diagrams-windows",
+  "test_cases": [
+    {
+      "input": "how to draw clean readable diagrams in draw.io",
+      "should_trigger": true
+    },
+    {
+      "input": "rules for generating draw.io diagrams with proper routing",
+      "should_trigger": true
+    },
+    {
+      "input": "text overflowing shapes in draw.io",
+      "should_trigger": true
+    },
+    {
+      "input": "install vscode extension",
+      "should_trigger": false
+    },
+    {
+      "input": "setup mcp server on windows",
+      "should_trigger": false
+    }
+  ]
+}
